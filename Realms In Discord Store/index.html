@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bienvenido a Realms in Discord</title>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main id="auth-container">
+        <div id="login-view">
+            <header>
+                <h1>Iniciar Sesión</h1>
+            </header>
+            <form id="login-form">
+                <div class="input-group">
+                    <label for="login-username">Usuario</label>
+                    <input type="text" id="login-username" required>
+                </div>
+                <div class="input-group">
+                    <label for="login-password">Contraseña</label>
+                    <input type="password" id="login-password" required>
+                </div>
+                <button type="submit" class="accent-button">Ingresar</button>
+            </form>
+            <p class="form-footer">
+                ¿No tienes cuenta? <a href="#" id="show-register">Regístrate aquí</a>
+            </p>
+        </div>
+
+        <div id="register-view" class="hidden">
+            <header>
+                <h1>Crear Cuenta</h1>
+            </header>
+            <form id="register-form">
+                <div class="input-group">
+                    <label for="register-username">Crea un usuario</label>
+                    <input type="text" id="register-username" required>
+                </div>
+                <div class="input-group">
+                    <label for="register-password">Crea una contraseña</label>
+                    <input type="password" id="register-password" required>
+                </div>
+                 <div class="input-group">
+                    <label for="register-email">Email</label>
+                    <input type="email" id="register-email" required>
+                </div>
+                <div class="input-group">
+                    <label for="register-birthdate">Fecha de Nacimiento</label>
+                    <input type="date" id="register-birthdate" required>
+                </div>
+                <button type="submit" class="accent-button">Registrarse</button>
+            </form>
+             <p class="form-footer">
+                ¿Ya tienes cuenta? <a href="#" id="show-login">Inicia sesión</a>
+            </p>
+        </div>
+         <div id="form-messages"></div>
+    </main>
+
+    <script type="module" src="./js/auth.js"></script>
+
+</body>
+</html>

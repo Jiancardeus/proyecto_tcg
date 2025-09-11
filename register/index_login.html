@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y" crossorigin="anonymous"></script>
+    <title>login</title>
+    
+    <link rel="stylesheet" href="css/style_login.css">
+  </head>
+
+<head>
+  <div class="titulo">
+  <h1><strong>ingresar</strong></h1>
+</div>
+</head>
+
+<body>
+  <body class = "body_login">
+    <form class="form-wrapper">
+      <div class="mb-3">
+        <label for="inputGmail" class="form-label"><strong>Gmail</strong></label>
+        <input type="email" class="form-control" id="inputGmail_log" aria-describedby="gmailHelp">
+        <div id="gmailHelp_log" class="texto_gmail"><strong>Ingresa tu correo.</strong></div>
+      </div>
+      <div class="mb-3">
+        <label for="inputpass" class="form-label"><strong>Contraseña</strong></label>
+        <input type="password" class="form-control" id="inputpass_log">
+      </div>
+      <button type="submit" class="btn btn-primary w-100 ">ingresar</button>
+      <button type="button" id="Boton" class="btn btn">Registrar cuenta</button>
+    </form>
+    <script src="login.js"></script>
+</body>
+
+</html>

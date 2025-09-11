@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"></script>
+    <title>Register</title>
+    <script src="register.js"></script>
+    <link rel="stylesheet" href="css/style_register.css">
+  </head>
+  <body class="body_register">
+    <div class="titulo">
+      <h1><strong>registrar cuenta</strong></h1>
+    </div>
+    <form class="form-wrapper">
+      <div class="mb-3">
+        <label for="inputGmail" class="form-label"><strong>Gmail</strong></label>
+        <input type="email" class="form-control" id="inputGmail" aria-describedby="gmailHelp">
+        <div id="gmailHelp" class="texto_gmail"><strong>Ingresa tu correo.</strong></div>
+      </div>
+      <div class="mb-3">
+        <label for="inputpass" class="form-label"><strong>Contraseña</strong></label>
+        <input type="password" class="form-control" id="inputpass">
+      </div>
+      <button type="submit" id="boton_reg" class="btn btn-primary w-100">Registrar</button>
+    </form>
+  </body>
+</html>

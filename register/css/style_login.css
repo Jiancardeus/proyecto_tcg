@@ -1,0 +1,99 @@
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+.body_login {
+    margin: 0;
+    height: 100vh;             
+    display: flex;
+    justify-content: center;    
+    align-items: center;        
+
+  }
+
+body{
+    background-image: linear-gradient(rgba(133, 133, 70, 0.575), rgba(121, 104, 104, 0.5)),
+                      url('../images/wallpaper_reals_in_discord.png');
+    background-size: cover;     
+    background-repeat: no-repeat;
+    background-position: center;
+    filter: brightness(0.9);
+}
+        
+.form-label {
+font-weight: 600;
+color: #000000;
+margin-bottom: 6px;
+}
+        
+.form-control {
+border: 2px solid #000000;
+border-radius: 8px;
+padding: 12px 15px;
+font-size: 16px;
+transition: all 0.3s;
+}
+
+.texto_gmail {
+  font-size: 13px;
+  color: #000000;
+  margin-top: 5px;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center; 
+}
+
+
+.main-content {
+margin-left: auto; 
+width: 100%;
+max-width: 500px;
+display: flex;
+flex-direction: column;
+justify-content: center;
+padding-right: 5%; 
+}
+
+.titulo {
+    text-align: right;
+    margin-bottom: 30px;
+    color: white;
+    padding: 15px;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.titulo h1 {
+    font-weight: 800;
+    font-size: 2.5rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.form-wrapper {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.btn-primary {
+    background: linear-gradient(to right, #6a11cb, #2575fc);
+    border: none;
+    padding: 12px;
+    font-weight: 600;
+    font-size: 18px;
+    transition: all 0.3s;
+}
+
+        
+
+        
+
